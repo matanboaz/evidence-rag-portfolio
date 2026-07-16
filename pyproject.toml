@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evidence-rag"
+version = "0.1.0"
+description = "A bilingual, evidence-first document search and question-answering toolkit"
+requires-python = ">=3.10"
+dependencies = ["pypdf==7.3.1", "langdetect==1.0.9"]
+
+[project.optional-dependencies]
+models = ["sentence-transformers>=5.0,<6"]
+ui = ["streamlit>=1.45,<2"]
+dev = ["ruff==0.12.11"]
+
+[project.scripts]
+evidence-rag = "evidence_rag.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 105
