@@ -59,3 +59,4 @@ The data path is `PDF/TXT → pages → chunks → ranked evidence → answer wi
 - [Providers and local data](docs/providers.md): explicit keyless, loopback and hosted modes; what leaves your machine.
 - [Evaluation and verification](docs/evaluation.md): methodology, the benchmark's limits and what the cross-platform workflow actually checks.
 - [Error analysis](ERROR_ANALYSIS.md): a repeatable failure taxonomy with measured examples and next checks.
+- [Architecture](ARCHITECTURE.md): implementation, retrieval and evidence rules, configuration, and verification.
