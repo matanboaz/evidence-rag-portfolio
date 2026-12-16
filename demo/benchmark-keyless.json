@@ -1,0 +1,362 @@
+{
+  "corpus": "invented bilingual fixture",
+  "top_k": 3,
+  "embedding": "char-ngram-hash-v2:512",
+  "reranker": "TokenCoverageReranker",
+  "table": [
+    {
+      "language": "en",
+      "method": "lexical",
+      "queries": 4,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "median_ms": 8.762
+    },
+    {
+      "language": "en→he",
+      "method": "lexical",
+      "queries": 1,
+      "recall_at_k": 0.0,
+      "mrr_at_k": 0.0,
+      "median_ms": 6.274
+    },
+    {
+      "language": "he",
+      "method": "lexical",
+      "queries": 4,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "median_ms": 0.058
+    },
+    {
+      "language": "he→en",
+      "method": "lexical",
+      "queries": 1,
+      "recall_at_k": 0.0,
+      "mrr_at_k": 0.0,
+      "median_ms": 0.046
+    },
+    {
+      "language": "mixed",
+      "method": "lexical",
+      "queries": 1,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "median_ms": 3.941
+    },
+    {
+      "language": "en",
+      "method": "dense",
+      "queries": 4,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "median_ms": 0.327
+    },
+    {
+      "language": "en→he",
+      "method": "dense",
+      "queries": 1,
+      "recall_at_k": 0.0,
+      "mrr_at_k": 0.0,
+      "median_ms": 0.302
+    },
+    {
+      "language": "he",
+      "method": "dense",
+      "queries": 4,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "median_ms": 0.273
+    },
+    {
+      "language": "he→en",
+      "method": "dense",
+      "queries": 1,
+      "recall_at_k": 0.0,
+      "mrr_at_k": 0.0,
+      "median_ms": 0.267
+    },
+    {
+      "language": "mixed",
+      "method": "dense",
+      "queries": 1,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "median_ms": 0.36
+    },
+    {
+      "language": "en",
+      "method": "hybrid",
+      "queries": 4,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "median_ms": 9.196
+    },
+    {
+      "language": "en→he",
+      "method": "hybrid",
+      "queries": 1,
+      "recall_at_k": 0.0,
+      "mrr_at_k": 0.0,
+      "median_ms": 6.668
+    },
+    {
+      "language": "he",
+      "method": "hybrid",
+      "queries": 4,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "median_ms": 0.323
+    },
+    {
+      "language": "he→en",
+      "method": "hybrid",
+      "queries": 1,
+      "recall_at_k": 0.0,
+      "mrr_at_k": 0.0,
+      "median_ms": 0.305
+    },
+    {
+      "language": "mixed",
+      "method": "hybrid",
+      "queries": 1,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "median_ms": 4.415
+    },
+    {
+      "language": "en",
+      "method": "hybrid+rerank",
+      "queries": 4,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "median_ms": 9.964
+    },
+    {
+      "language": "en→he",
+      "method": "hybrid+rerank",
+      "queries": 1,
+      "recall_at_k": 0.0,
+      "mrr_at_k": 0.0,
+      "median_ms": 7.571
+    },
+    {
+      "language": "he",
+      "method": "hybrid+rerank",
+      "queries": 4,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "median_ms": 0.573
+    },
+    {
+      "language": "he→en",
+      "method": "hybrid+rerank",
+      "queries": 1,
+      "recall_at_k": 0.0,
+      "mrr_at_k": 0.0,
+      "median_ms": 0.598
+    },
+    {
+      "language": "mixed",
+      "method": "hybrid+rerank",
+      "queries": 1,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "median_ms": 5.431
+    }
+  ],
+  "document_profiles": {
+    "library-en.txt": {
+      "classification": "single-language",
+      "languages": [
+        "en"
+      ],
+      "scripts": [
+        "latin"
+      ],
+      "note": "Best-effort profile; short or ambiguous text can remain undetermined."
+    },
+    "library-he.txt": {
+      "classification": "single-language",
+      "languages": [
+        "he"
+      ],
+      "scripts": [
+        "hebrew"
+      ],
+      "note": "Best-effort profile; short or ambiguous text can remain undetermined."
+    },
+    "river-he.txt": {
+      "classification": "single-language",
+      "languages": [
+        "he"
+      ],
+      "scripts": [
+        "hebrew"
+      ],
+      "note": "Best-effort profile; short or ambiguous text can remain undetermined."
+    },
+    "rivers-en.txt": {
+      "classification": "single-language",
+      "languages": [
+        "en"
+      ],
+      "scripts": [
+        "latin"
+      ],
+      "note": "Best-effort profile; short or ambiguous text can remain undetermined."
+    },
+    "solar-en.txt": {
+      "classification": "single-language",
+      "languages": [
+        "en"
+      ],
+      "scripts": [
+        "latin"
+      ],
+      "note": "Best-effort profile; short or ambiguous text can remain undetermined."
+    },
+    "solar-he.txt": {
+      "classification": "single-language",
+      "languages": [
+        "he"
+      ],
+      "scripts": [
+        "hebrew"
+      ],
+      "note": "Best-effort profile; short or ambiguous text can remain undetermined."
+    },
+    "trees-en.txt": {
+      "classification": "single-language",
+      "languages": [
+        "en"
+      ],
+      "scripts": [
+        "latin"
+      ],
+      "note": "Best-effort profile; short or ambiguous text can remain undetermined."
+    },
+    "trees-he.txt": {
+      "classification": "single-language",
+      "languages": [
+        "he"
+      ],
+      "scripts": [
+        "hebrew"
+      ],
+      "note": "Best-effort profile; short or ambiguous text can remain undetermined."
+    },
+    "workshop-mixed.txt": {
+      "classification": "mixed",
+      "languages": [
+        "en",
+        "he"
+      ],
+      "scripts": [
+        "latin",
+        "hebrew"
+      ],
+      "note": "Best-effort profile; short or ambiguous text can remain undetermined."
+    }
+  },
+  "example_failures": [
+    {
+      "language": "en→he",
+      "method": "lexical",
+      "query": "When do volunteers record the tree species?",
+      "expected": "trees-he.txt",
+      "returned": [
+        "trees-en.txt",
+        "solar-en.txt",
+        "workshop-mixed.txt"
+      ]
+    },
+    {
+      "language": "he→en",
+      "method": "lexical",
+      "query": "מתי מד המים גורם להתרעת הצפה?",
+      "expected": "rivers-en.txt",
+      "returned": [
+        "river-he.txt"
+      ]
+    },
+    {
+      "language": "en→he",
+      "method": "dense",
+      "query": "When do volunteers record the tree species?",
+      "expected": "trees-he.txt",
+      "returned": [
+        "trees-en.txt",
+        "workshop-mixed.txt",
+        "library-en.txt"
+      ]
+    },
+    {
+      "language": "he→en",
+      "method": "dense",
+      "query": "מתי מד המים גורם להתרעת הצפה?",
+      "expected": "rivers-en.txt",
+      "returned": [
+        "river-he.txt",
+        "trees-he.txt",
+        "solar-he.txt"
+      ]
+    },
+    {
+      "language": "en→he",
+      "method": "hybrid",
+      "query": "When do volunteers record the tree species?",
+      "expected": "trees-he.txt",
+      "returned": [
+        "trees-en.txt",
+        "workshop-mixed.txt",
+        "solar-en.txt"
+      ]
+    },
+    {
+      "language": "he→en",
+      "method": "hybrid",
+      "query": "מתי מד המים גורם להתרעת הצפה?",
+      "expected": "rivers-en.txt",
+      "returned": [
+        "river-he.txt",
+        "trees-he.txt",
+        "solar-he.txt"
+      ]
+    },
+    {
+      "language": "en→he",
+      "method": "hybrid+rerank",
+      "query": "When do volunteers record the tree species?",
+      "expected": "trees-he.txt",
+      "returned": [
+        "trees-en.txt",
+        "workshop-mixed.txt",
+        "solar-en.txt"
+      ]
+    },
+    {
+      "language": "he→en",
+      "method": "hybrid+rerank",
+      "query": "מתי מד המים גורם להתרעת הצפה?",
+      "expected": "rivers-en.txt",
+      "returned": [
+        "river-he.txt",
+        "trees-he.txt",
+        "solar-he.txt"
+      ]
+    }
+  ],
+  "unanswerable_examples": [
+    {
+      "language": "en",
+      "query": "ZXQJ17 NPMV23",
+      "status": "insufficient_evidence"
+    },
+    {
+      "language": "he",
+      "query": "מהו גובה התקרה במוזיאון?",
+      "status": "answered"
+    }
+  ]
+}

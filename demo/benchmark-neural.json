@@ -1,0 +1,324 @@
+{
+  "corpus": "invented bilingual fixture",
+  "top_k": 3,
+  "embedding": "local-sentence-transformer:b99ed7a80cd680fbd7f480277f52c49ed1e3bf2652303387f7dea9c079717dd5",
+  "reranker": "LocalCrossEncoder",
+  "table": [
+    {
+      "language": "en",
+      "method": "lexical",
+      "queries": 4,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "median_ms": 8.776
+    },
+    {
+      "language": "en→he",
+      "method": "lexical",
+      "queries": 1,
+      "recall_at_k": 0.0,
+      "mrr_at_k": 0.0,
+      "median_ms": 7.616
+    },
+    {
+      "language": "he",
+      "method": "lexical",
+      "queries": 4,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "median_ms": 0.072
+    },
+    {
+      "language": "he→en",
+      "method": "lexical",
+      "queries": 1,
+      "recall_at_k": 0.0,
+      "mrr_at_k": 0.0,
+      "median_ms": 0.06
+    },
+    {
+      "language": "mixed",
+      "method": "lexical",
+      "queries": 1,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "median_ms": 4.605
+    },
+    {
+      "language": "en",
+      "method": "dense",
+      "queries": 4,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 0.625,
+      "median_ms": 20.776
+    },
+    {
+      "language": "en→he",
+      "method": "dense",
+      "queries": 1,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "median_ms": 17.182
+    },
+    {
+      "language": "he",
+      "method": "dense",
+      "queries": 4,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "median_ms": 19.577
+    },
+    {
+      "language": "he→en",
+      "method": "dense",
+      "queries": 1,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 0.5,
+      "median_ms": 19.579
+    },
+    {
+      "language": "mixed",
+      "method": "dense",
+      "queries": 1,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "median_ms": 18.914
+    },
+    {
+      "language": "en",
+      "method": "hybrid",
+      "queries": 4,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "median_ms": 28.483
+    },
+    {
+      "language": "en→he",
+      "method": "hybrid",
+      "queries": 1,
+      "recall_at_k": 0.0,
+      "mrr_at_k": 0.0,
+      "median_ms": 24.39
+    },
+    {
+      "language": "he",
+      "method": "hybrid",
+      "queries": 4,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "median_ms": 19.186
+    },
+    {
+      "language": "he→en",
+      "method": "hybrid",
+      "queries": 1,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 0.5,
+      "median_ms": 19.101
+    },
+    {
+      "language": "mixed",
+      "method": "hybrid",
+      "queries": 1,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "median_ms": 23.217
+    },
+    {
+      "language": "en",
+      "method": "hybrid+rerank",
+      "queries": 4,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "median_ms": 198.185
+    },
+    {
+      "language": "en→he",
+      "method": "hybrid+rerank",
+      "queries": 1,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 0.5,
+      "median_ms": 209.787
+    },
+    {
+      "language": "he",
+      "method": "hybrid+rerank",
+      "queries": 4,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "median_ms": 118.58
+    },
+    {
+      "language": "he→en",
+      "method": "hybrid+rerank",
+      "queries": 1,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 0.5,
+      "median_ms": 93.257
+    },
+    {
+      "language": "mixed",
+      "method": "hybrid+rerank",
+      "queries": 1,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "median_ms": 209.36
+    }
+  ],
+  "document_profiles": {
+    "library-en.txt": {
+      "classification": "single-language",
+      "languages": [
+        "en"
+      ],
+      "scripts": [
+        "latin"
+      ],
+      "note": "Best-effort profile; short or ambiguous text can remain undetermined."
+    },
+    "library-he.txt": {
+      "classification": "single-language",
+      "languages": [
+        "he"
+      ],
+      "scripts": [
+        "hebrew"
+      ],
+      "note": "Best-effort profile; short or ambiguous text can remain undetermined."
+    },
+    "river-he.txt": {
+      "classification": "single-language",
+      "languages": [
+        "he"
+      ],
+      "scripts": [
+        "hebrew"
+      ],
+      "note": "Best-effort profile; short or ambiguous text can remain undetermined."
+    },
+    "rivers-en.txt": {
+      "classification": "single-language",
+      "languages": [
+        "en"
+      ],
+      "scripts": [
+        "latin"
+      ],
+      "note": "Best-effort profile; short or ambiguous text can remain undetermined."
+    },
+    "solar-en.txt": {
+      "classification": "single-language",
+      "languages": [
+        "en"
+      ],
+      "scripts": [
+        "latin"
+      ],
+      "note": "Best-effort profile; short or ambiguous text can remain undetermined."
+    },
+    "solar-he.txt": {
+      "classification": "single-language",
+      "languages": [
+        "he"
+      ],
+      "scripts": [
+        "hebrew"
+      ],
+      "note": "Best-effort profile; short or ambiguous text can remain undetermined."
+    },
+    "trees-en.txt": {
+      "classification": "single-language",
+      "languages": [
+        "en"
+      ],
+      "scripts": [
+        "latin"
+      ],
+      "note": "Best-effort profile; short or ambiguous text can remain undetermined."
+    },
+    "trees-he.txt": {
+      "classification": "single-language",
+      "languages": [
+        "he"
+      ],
+      "scripts": [
+        "hebrew"
+      ],
+      "note": "Best-effort profile; short or ambiguous text can remain undetermined."
+    },
+    "workshop-mixed.txt": {
+      "classification": "mixed",
+      "languages": [
+        "en",
+        "he"
+      ],
+      "scripts": [
+        "latin",
+        "hebrew"
+      ],
+      "note": "Best-effort profile; short or ambiguous text can remain undetermined."
+    }
+  },
+  "example_failures": [
+    {
+      "language": "en→he",
+      "method": "lexical",
+      "query": "When do volunteers record the tree species?",
+      "expected": "trees-he.txt",
+      "returned": [
+        "trees-en.txt",
+        "solar-en.txt",
+        "workshop-mixed.txt"
+      ]
+    },
+    {
+      "language": "he→en",
+      "method": "lexical",
+      "query": "מתי מד המים גורם להתרעת הצפה?",
+      "expected": "rivers-en.txt",
+      "returned": [
+        "river-he.txt"
+      ]
+    },
+    {
+      "language": "en→he",
+      "method": "hybrid",
+      "query": "When do volunteers record the tree species?",
+      "expected": "trees-he.txt",
+      "returned": [
+        "trees-en.txt",
+        "solar-en.txt",
+        "library-en.txt"
+      ]
+    }
+  ],
+  "unanswerable_examples": [
+    {
+      "language": "en",
+      "query": "ZXQJ17 NPMV23",
+      "status": "insufficient_evidence"
+    },
+    {
+      "language": "he",
+      "query": "מהו גובה התקרה במוזיאון?",
+      "status": "answered"
+    }
+  ],
+  "environment": {
+    "python": "3.10.12",
+    "system": "Linux",
+    "threads": 2,
+    "sentence-transformers": "5.7.0",
+    "torch": "2.14.1+cpu"
+  },
+  "models": {
+    "embedding": {
+      "repo": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42"
+    },
+    "reranker": {
+      "repo": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+      "revision": "1427fd652930e4ba29e8149678df786c240d8825"
+    }
+  }
+}
